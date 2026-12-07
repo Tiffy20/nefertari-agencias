@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Viajes Internacionales - Agencia Demo</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Viajes Internacionales" name="keywords">
+    <meta content="Conoce los mejores viajes alrededor del mundo" name="description">
+
+    <!-- Favicon -->
+    <link href="favicon.ico" type="image/x-icon" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- WhatsApp icon Start-->
+     <div id="whatsapp">
+
+     </div>
+    <!-- WhatsApp icon End-->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0" id="inicio">
+        <nav class="navbar navbar-expand-lg bg-white navbar-light fixed-top py-3 py-lg-0 px-lg-5">
+            <a href="/" class="navbar-brand ml-lg-3" id="logo">
+            </a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-between px-lg-3" id="navbarCollapse">
+                <div class="navbar-nav m-auto py-0">
+                    <div class="nav-item dropdown" id="internacionales">
+                    </div>
+                    <div id="nacionales">
+                    </div>
+                    <div class="nav-item dropdown" id="mas-destinos">
+                    </div>                    <a href="/#aboutus" class="nav-item nav-link">¿Quiénes Somos?</a>
+                    <a href="/#contact" class="nav-item nav-link">Contacto</a>
+                </div>
+                <div id="cambio">
+
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+    
+    <!-- Iframe Start-->
+    <div style="width: 100%; height: 100vh; min-height: 100vh; margin-top: 84px;" id="iframe">
+    </div>
+   <!-- Iframe End-->
+
+
+    <!-- Footer Start -->
+    <div class="footer container-fluid position-relative bg-dark py-3" style="margin-top: 90px;" id="contact">
+        <div class="container pt-3">
+            <div class="row">
+                <div class="col-lg-6 pr-lg-5 mb-3" id="footer">
+                </div>
+                <div class="col-lg-6 pl-lg-5">
+                        <h1 class="text-white text-center mb-4">Contáctanos</h1>
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="col-sm-6">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control bg-transparent p-4" placeholder="Nombre" required="required" id="nombre"/>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="form-group">
+                                        <input type="email" class="form-control bg-transparent p-4" placeholder="Correo" required="required" id="correo"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-6">
+                                    <div class="form-group">
+                                        <input type="number" class="form-control bg-transparent p-4" placeholder="WhatsApp" required="required" id="tel"/>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control bg-transparent p-4" placeholder="Asunto" required="required" id="asunto"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-12">
+                                    <div class="form-group">
+                                        <input type="text" class="form-control bg-transparent p-4" placeholder="Mensaje" required="required" id="mensaje"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-12">
+                                    <button onclick="sendEmail()" class="btn btn-primary btn-block" type="button" style="height: 47px;" id="enviar">Enviar</button>
+                                </div>
+                            </div>
+                        </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-light border-top py-4" style="border-color: rgba(256, 256, 256, .15) !important;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center text-md-center mb-3 mb-md-0">
+                    <p class="m-0 text-white">Desarrollado por <a href="https://nuevaeradigital.mx" target="_blank">Nueva Era Digital</a>. &copy; Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <!--<a href="#" class="btn btn-lg btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>-->
+
+
+    <!-- JavaScript Libraries -->
+    <script src="js/internacionales.js"></script>
+    <script src="js/estructura.js"></script>
+    <script src="js/conf.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template Javascript -->
+</body>
+
+</html>
